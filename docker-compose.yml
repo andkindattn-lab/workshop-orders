@@ -1,0 +1,10 @@
+services:
+  workshop:
+    build: .
+    stdin_open: true
+    tty: true
+    volumes:
+      - workshop_data:/app/data
+
+volumes:
+  workshop_data:

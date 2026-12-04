@@ -1,0 +1,73 @@
+{
+  "clients": [
+    {
+      "id": 1,
+      "name": "Иванов Иван",
+      "phone": "+996700000001"
+    },
+    {
+      "id": 2,
+      "name": "Петрова Анна",
+      "phone": "+996700000002"
+    },
+    {
+      "id": 3,
+      "name": "Сидоров Пётр",
+      "phone": "+996700000003"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "client_id": 1,
+      "service": {
+        "kind": "fixed",
+        "title": "Замена экрана телефона",
+        "price": 2500.0
+      },
+      "quantity": 1.0,
+      "description": "Samsung A52",
+      "status": "выдан",
+      "created": "2026-10-20 10:15",
+      "paid": true,
+      "completed": "2026-10-22 16:40",
+      "cancel_reason": ""
+    },
+    {
+      "id": 2,
+      "client_id": 2,
+      "service": {
+        "kind": "hourly",
+        "title": "Диагностика ноутбука",
+        "price": 400.0
+      },
+      "quantity": 1.2,
+      "description": "Не включается",
+      "status": "в работе",
+      "created": "2026-10-22 14:30",
+      "paid": false,
+      "completed": null,
+      "cancel_reason": ""
+    },
+    {
+      "id": 3,
+      "client_id": 3,
+      "service": {
+        "kind": "fixed",
+        "title": "Замена аккумулятора",
+        "price": 1800.0
+      },
+      "quantity": 2.0,
+      "description": "Два планшета",
+      "status": "принят",
+      "created": "2026-10-25 09:00",
+      "paid": false,
+      "completed": null,
+      "cancel_reason": ""
+    }
+  ],
+  "meta": {
+    "next_client_id": 4,
+    "next_order_id": 4
+  }
+}
